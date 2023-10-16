@@ -26,3 +26,10 @@
 | QmageDecodeCodecType | rgb_encoder_mode | |
 | QmageDecodeCodecType | alpha_encoder_mode | |
 | QmageRawImageType | out_type | |
+
+# Qmage_DecoderVersion
+| Type | Name | Values | Comments |
+| ---- | ---- | ------ | -------- |
+| Qmage_DecoderVersion | QM_DEC_QMAGE_VER_1_43_LESS | enum |
+| Qmage_DecoderVersion | QM_DEC_QMAGE_VER_1_43_MORE | enum |
+| Qmage_DecoderVersion | QM_DEC_QMAGE_VER_1_70 | enum |
