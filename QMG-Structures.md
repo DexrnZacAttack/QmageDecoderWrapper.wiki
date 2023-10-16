@@ -50,3 +50,26 @@
 | Qmage_V_DecoderVersion | QM_DEC_VCODEC_VER_3_01_TAG_LESS_5 | enum |
 | Qmage_V_DecoderVersion | QM_DEC_VCODEC_VER_3_01_TAG_MORE_5 | enum |
 | Qmage_V_DecoderVersion | QM_DEC_VCODEC_VER_3_01_QMAGE_1_01 | enum |
+
+# Qmage_VDecoderVMODE_T
+| Type | Name | Values |
+| ---- | ---- | ------ |
+| int8_t | _bf0 | 0 |
+
+# QmageDecAniInfo
+TODO
+
+# QmageDecodeCodecType
+| Type | Name | Values |
+| ---- | ---- | ------ |
+| QmageDecodeCodecType | QMAGE_DEC_V16_SHORT_INDEX | enum |
+| QmageDecodeCodecType | QMAGE_DEC_W2_PASS | enum |
+| QmageDecodeCodecType | QMAGE_DEC_V16_BYTE_INDEX | enum |
+| QmageDecodeCodecType | QMAGE_DEC_W1_PASS | enum |
+| QmageDecodeCodecType | QMAGE_DEC_FCODEC | enum |
+| QmageDecodeCodecType | QMAGE_DEC_W1_PASS_FROM_W_ADAPTIVE | enum |
+| QmageDecodeCodecType | QMAGE_DEC_V24_SHORT_INDEX | enum |
+| QmageDecodeCodecType | QMAGE_DEC_W2_PASS_ONLY | enum | 
+| QmageDecodeCodecType | QMAGE_DEC_PV | enum |
+| QmageDecodeCodecType | QMAGE_DEC_SLV | enum |
+| QmageDecodeCodecType | QMAGE_DEC_QV | enum |
