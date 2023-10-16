@@ -1,7 +1,6 @@
 # Qmage_DecderLowInfo
-
-| Type | Name | Values | Comments |
-| ---- | ---- | ------ | -------- |
+| Type | Name | Values |
+| ---- | ---- | ------ |
 | QM_BOOL | Ver200_SPEED | QM_BOOL_TRUE |
 | QM_BOOL | IS_ANIMATION | QM_BOOL_FALSE |
 | QM_BOOL | UseExtraException | QM_BOOL_TRUE |
@@ -28,8 +27,26 @@
 | QmageRawImageType | out_type | |
 
 # Qmage_DecoderVersion
-| Type | Name | Values | Comments |
-| ---- | ---- | ------ | -------- |
+| Type | Name | Values |
+| ---- | ---- | ------ |
 | Qmage_DecoderVersion | QM_DEC_QMAGE_VER_1_43_LESS | enum |
 | Qmage_DecoderVersion | QM_DEC_QMAGE_VER_1_43_MORE | enum |
 | Qmage_DecoderVersion | QM_DEC_QMAGE_VER_1_70 | enum |
+
+# Qmage_F_DecoderVersion
+| Type | Name | Values |
+| ---- | ---- | ------ |
+| Qmage_F_DecoderVersion | QM_DEC_FCODEC_VER_1_00 | enum |
+| Qmage_F_DecoderVersion | QM_DEC_FCODEC_VER_1_00_QMAGE_1_01 | enum |
+
+# Qmage_V_DecoderVersion
+| Type | Name | Values |
+| ---- | ---- | ------ |
+| Qmage_V_DecoderVersion | QM_DEC_VCODEC_VER_2_00 | enum |
+| Qmage_V_DecoderVersion | QM_DEC_VCODEC_VER_2_00_T | enum |
+| Qmage_V_DecoderVersion | QM_DEC_VCODEC_VER_3_00_TAG_LESS_5 | enum |
+| Qmage_V_DecoderVersion | QM_DEC_VCODEC_VER_3_00_TAG_MORE_5 | enum |
+| Qmage_V_DecoderVersion | QM_DEC_VCODEC_VER_3_00_11_EXCLUSIVE_OR | enum |
+| Qmage_V_DecoderVersion | QM_DEC_VCODEC_VER_3_01_TAG_LESS_5 | enum |
+| Qmage_V_DecoderVersion | QM_DEC_VCODEC_VER_3_01_TAG_MORE_5 | enum |
+| Qmage_V_DecoderVersion | QM_DEC_VCODEC_VER_3_01_QMAGE_1_01 | enum |
