@@ -73,3 +73,20 @@ TODO
 | QmageDecodeCodecType | QMAGE_DEC_PV | enum |
 | QmageDecodeCodecType | QMAGE_DEC_SLV | enum |
 | QmageDecodeCodecType | QMAGE_DEC_QV | enum |
+
+# QmageDecoderAniInfo
+| Type | Name | Values |
+| ---- | ---- | ------ |
+| QMUCHAR* | pPreImage16 | pointer |
+| QMUCHAR* | pPreAlphaImage | pointer |
+| QMUCHAR* | pInputBuffer | pointer |
+| QMUCHAR* | pReadbuffer | pointer |
+| void* | pInput | pointer |
+| QmageIOType | input_type | |
+| QMINT32 | input_size | 0 |
+| QMINT32* | filehandler | pointer |
+| QMINT32 | filepos | 0 |
+| QMUINT32 | bytesInBuffer | 0 |
+| QMUINT32 | bufferpoint | 0 |
+| QMUINT32 | iBufferCount | 0 |
+| QMUINT32 | MINMUM_READ_SIZE | 0 |
